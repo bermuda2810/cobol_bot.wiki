@@ -12,7 +12,7 @@ Welcome to the cobol_bot wiki!
 * Document Generator Module: Converts extracted logic into technical or business documentation
 * Assistant Interface (UI): Simple web interface or Slack integration depending on agreement
 
-3.Files configuration & Operations Guide
+3. Files configuration & Operations Guide
 * Configuration File Template: Template file containing Git repo link, access key, model configuration...
 * Environment Setup Guide: Instructions to set up Development / Production environments
 * Admin Operation Manual: Bot operation guide including restart, logging, prompt configuration, etc.
