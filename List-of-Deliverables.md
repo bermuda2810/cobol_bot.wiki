@@ -3,7 +3,7 @@ Welcome to the cobol_bot wiki!
 1. Documents and System Design
   * Proposal / Solution Overview: Overview of the solution, processing flow, and objectives of using the Bot (already discussed in previous session)
   * System Architecture Diagram: Overall architecture (Bot, LLM API, Interface, Infra...)
-  *Assistant Interface Spec: Interaction method between PO/BA/SE and the Bot (web UI or chat plugin)
+  * Assistant Interface Spec: Interaction method between PO/BA/SE and the Bot (web UI or chat plugin)
 
 2. Modules
 * Bot Assistant Core: Handles user requests
